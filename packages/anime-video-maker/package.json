@@ -1,0 +1,20 @@
+{
+  "name": "anime-video-maker",
+  "version": "1.0.0",
+  "description": "Check image metadata and plan focal-point crops for anime video first frames, including vertical shorts and widescreen shots.",
+  "homepage": "https://animevideomaker.ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anime-Video-Maker/anime-video-maker.git",
+    "directory": "packages/anime-video-maker"
+  },
+  "license": "MIT",
+  "keywords": ["image-to-video", "aspect-ratio", "image-crop", "first-frame", "anime", "canvas"],
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "type": "commonjs",
+  "sideEffects": false,
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test test.mjs" },
+  "publishConfig": { "registry": "https://registry.npmjs.org/", "access": "public" }
+}
