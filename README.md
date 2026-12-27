@@ -60,6 +60,16 @@ In your video editor, hold the original drawing on screen for a second before cu
 
 For YouTube Shorts, Instagram Reels, or TikTok, choose **9:16** in Text to video. Keep the cat’s face near the center and leave space for captions. In Image to video, the uploaded picture determines the aspect ratio. Crop your illustration before uploading, and check that both the cat and the doorknob are still visible. The audience needs to see where the cat is looking.
 
+**For developers**
+
+If the cat sits off-center, a vertical crop can cut it out of the shot. Use [anime-video-maker on npm](https://www.npmjs.com/package/anime-video-maker) to plan a 9:16 crop around the cat’s face and check the first frame’s size and format before upload.
+
+```sh
+npm install anime-video-maker
+```
+
+See the [JavaScript and Canvas examples](./packages/anime-video-maker/README.md) for a working crop calculation.
+
 ### Cut a teaser for a story
 
 Download the clip and cut to your title just as the cat looks up. Then try another take with one change to the prompt. Replace the familiar jingle of keys with three slow knocks. The same closed door now leaves the audience with a different question. Who’s on the other side?
